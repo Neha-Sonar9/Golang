@@ -1,0 +1,11 @@
+//User Input
+
+fmt.Scanf("%s", object_arguments)
+ fmt.Scanf("%s", &name)
+
+ >>> go run main.go
+Enter your name:
+
+
+//Example 2: Reading Multiple Inputs
+    fmt.Scanf("%s %t", &name, &isMuggle)

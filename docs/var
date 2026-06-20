@@ -1,0 +1,73 @@
+//Variables Syntax and Declaration
+
+var s string = "Hello world"
+var i int = 100
+var b bool = false
+
+
+//Running a Simple Example
+package main
+
+import "fmt"
+
+func main() {
+    var greeting string = "Hello World"
+    fmt.Println(greeting)
+}
+
+
+//Printing Variables and Strings Together
+package main
+import "fmt"
+
+func main() {
+    var name string = "KodeKloud"
+    var user string = "Harry"
+    fmt.Print("Welcome to ", name, ", ", user)
+}
+
+//Standard Variable Declaration and Assignment
+package main
+
+import "fmt"
+
+func main() {
+    var user string
+    user = "Harry"
+    fmt.Println(user)
+}
+
+------------------------------------
+
+//Declaring Multiple Variables of the Same Type
+//You can declare and assign multiple variables of the same type in a single line. For example:
+package main
+
+import "fmt"
+
+func main() {
+    var s, t string = "foo", "bar"
+    fmt.Println(s)
+    fmt.Println(t)
+}
+The output will be:
+foo
+bar
+​
+
+/*Declaring Variables with Different Types
+When working with variables of different types, you can use a multi-line declaration format enclosed in parentheses, as shown below:
+package main*/
+
+import "fmt"
+
+func main() {
+    var (
+        s string = "foo"
+        i int    = 5
+    )
+    fmt.Println(s)
+    fmt.Println(i)
+}
+//Running this program will display the values "foo" and 5.
+​

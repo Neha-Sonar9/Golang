@@ -1,0 +1,20 @@
+//Basic Hello world Program in Go
+
+package main
+
+import "fmt"
+
+// This is a single line comment.
+// Comments are used to explain the code and are ignored by the compiler.
+
+func main() {
+    /*
+    This is a multi-line comment.
+    Multi-line comments span several lines.
+    */
+    fmt.Println("Hello, World")
+}
+
+---------------------------------------------------
+
+//Run program by command: go run main.go
